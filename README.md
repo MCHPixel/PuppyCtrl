@@ -77,8 +77,8 @@
 <!-- ABOUT THE PROJECT -->
 ## About The Project
 
-<img src="images/screenshot_a.png" alt="Logo" width="auto" height="256">
-<img src="images/screenshot_b.png" alt="Logo" width="auto" height="256">
+<img src="images/screenshot_a.png" alt="Logo" width="1645" height="auto">
+<img src="images/screenshot_b.png" alt="Logo" width="1645" height="auto">
 
 
 
@@ -92,12 +92,11 @@
 ### ControlOS
 
 <a href="https://control.tori.dog/">
-<img src="images/controlos-logo.png" alt="ControlOS" style="border-radius:12px;">
+<img src="images/controlos-rounded-corners.png" alt="ControlOS" style="border-radius:12px;">
 </a>
 
-This is the App that this mod Interacts with over its local API,
-it was created and developed by **Tori** and awesome developer,
-who also has a clear stance against AI!
+This is the App which this Minecraft Mod Interacts with over its local API,
+the App was created and developed by **Tori** a very awesome developer!
 
 Socials / Links to the Creator of the App
 - [Twitter](https://x.com/ToriQueenOfDogs)

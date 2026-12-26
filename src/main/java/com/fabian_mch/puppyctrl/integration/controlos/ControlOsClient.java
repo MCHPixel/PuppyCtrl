@@ -1,4 +1,4 @@
-package com.fabian_mch.puppyctrl.api;
+package com.fabian_mch.puppyctrl.integration.controlos;
 
 import com.fabian_mch.puppyctrl.Puppyctrl;
 import com.google.gson.Gson;
@@ -63,7 +63,8 @@ public class ControlOsClient {
         JsonObject appInfo = new JsonObject();
         appInfo.addProperty("name", "PuppyCtrl");
         appInfo.addProperty("description", "Minecraft mod that interacts with ControlOS by adding some features that depend on other mods such as Simple Voice Chat and Leashable Playercollars");
-        appInfo.addProperty("version", "1.0.0");
+        appInfo.addProperty("version", "0.1.2");
+        appInfo.addProperty("icon", "http://10.45.0.102:8070/PuppyCtrl.png");
 
         JsonArray permsArray = new JsonArray();
         for (String perm : requestedPermissions) {

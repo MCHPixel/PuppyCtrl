@@ -1,13 +1,15 @@
-package com.fabian_mch.puppyctrl.api.interactions;
+package com.fabian_mch.puppyctrl.integration.controlos.interactions;
 
 import com.fabian_mch.puppyctrl.Puppyctrl;
-import com.fabian_mch.puppyctrl.api.ControlOsClient;
+import com.fabian_mch.puppyctrl.integration.controlos.ControlOsClient;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 
 import java.util.List;
+
+import static com.fabian_mch.puppyctrl.integration.controlos.ToyNames.*;
 
 @EventBusSubscriber(modid = Puppyctrl.MODID, value = Dist.CLIENT)
 public class Initialize {
@@ -22,7 +24,7 @@ public class Initialize {
     * */
 
 
-    // Hook NeoForge's Startup
+    // Hook NeoForge's Startup lmao
     @SubscribeEvent
     public static void onClientSetup(FMLClientSetupEvent event) {
         Puppyctrl.LOGGER.info("Initialize.onClientSetup fired!");
@@ -41,8 +43,10 @@ public class Initialize {
 
             Puppyctrl.LOGGER.info("ControlOS is open! Requesting authorization...");
 
+
+
             // Here are the Permissions to request ----
-            ControlOsClient.authorizeApp(List.of("overlay.send", "presence", "text.send")).thenAccept(auth -> {
+            ControlOsClient.authorizeApp(List.of("presence", OVERLAY_TOY, TEXT_TOY, SHOCKER_SHOCK)).thenAccept(auth -> {
                 if (auth.success()) {
                     Puppyctrl.LOGGER.info("Authorized! Token: {}, Granted permissions: {}", auth.token(), auth.permissions());
                 } else {

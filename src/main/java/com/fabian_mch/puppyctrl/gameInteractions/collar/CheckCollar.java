@@ -1,4 +1,4 @@
-package com.fabian_mch.puppyctrl.api.compat;
+package com.fabian_mch.puppyctrl.gameInteractions.collar;
 
 import eu.pb4.trinkets.api.TrinketAttachment;
 import eu.pb4.trinkets.api.TrinketsApi;

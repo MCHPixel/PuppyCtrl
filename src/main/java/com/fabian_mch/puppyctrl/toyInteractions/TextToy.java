@@ -1,12 +1,14 @@
-package com.fabian_mch.puppyctrl.api.presetInteractions;
+package com.fabian_mch.puppyctrl.toyInteractions;
 
-import com.fabian_mch.puppyctrl.api.ControlOsClient;
+import com.fabian_mch.puppyctrl.integration.controlos.ControlOsClient;
 import com.google.gson.JsonObject;
 
-public class TextToy {
-    public static final String TOY_ID = "text.send";
+import static com.fabian_mch.puppyctrl.integration.controlos.ToyNames.TEXT_TOY;
 
-    public static void send(
+public class TextToy {
+    private static final String TOY_ID = TEXT_TOY;
+
+    public static void textToySend(
             String text,
             int timeoutMs,
             String font,
@@ -40,16 +42,16 @@ public class TextToy {
 
 
     public static void sendSimple(String text, int timeoutMs, String colorHex) {
-        send(text, timeoutMs, "default", colorHex, "normal", false, false, true);
+        textToySend(text, timeoutMs, "default", colorHex, "normal", false, false, true);
     }
 
     // --- Preset messages for PuppyCtrl events ---
 
     public static void sendCollarEquipped() {
-        send("Collar equipped! Good puppy~", 4000, "default", "#ff88cc", "normal", false, false, true);
+        textToySend("Collar equipped! Good puppy~", 4000, "default", "#ff88cc", "normal", false, true, true);
     }
 
     public static void sendCollarRemoved() {
-        send("Collar removed.", 3000, "default", "#aaaaaa", "normal", false, false, false);
+        textToySend("Collar on now!!", 8000, "default", "#D9312B", "small", true, true, true);
     }
 }

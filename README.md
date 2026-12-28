@@ -98,10 +98,11 @@
 This is the App which this Minecraft Mod Interacts with over its local API,
 the App was created and developed by **Tori** a very awesome developer!
 
+A desktop app that lets friends you've approved "take control" of your computer.
+
 Socials / Links to the Creator of the App
-- [Twitter](https://x.com/ToriQueenOfDogs)
 - [Website](https://control.tori.dog)
-- [Throne](https://throne.com/toridog)
+- [Twitter](https://x.com/ToriQueenOfDogs)
 - [Patreon](https://www.patreon.com/cw/toriannadog)
 
 
